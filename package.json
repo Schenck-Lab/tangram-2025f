@@ -2,7 +2,7 @@
     "name": "web_tangram",
     "version": "0.1.0",
     "private": true,
-    "homepage": "https://schenck-lab.github.io/tangram-web-pilot",
+    "homepage": "https://schenck-lab.github.io/tangram-2025f",
     "dependencies": {
         "@react-three/cannon": "^6.6.0",
         "@react-three/csg": "^3.2.0",
@@ -29,11 +29,19 @@
         "deploy:lab": "gh-pages -d build"
     },
     "browserslist": {
-        "production": [">0.2%", "not dead", "not op_mini all"],
-        "development": ["last 1 chrome version", "last 1 firefox version", "last 1 safari version"]
+        "production": [
+            ">0.2%",
+            "not dead",
+            "not op_mini all"
+        ],
+        "development": [
+            "last 1 chrome version",
+            "last 1 firefox version",
+            "last 1 safari version"
+        ]
     },
     "devDependencies": {
         "@babel/plugin-proposal-private-property-in-object": "^7.21.11",
-        "gh-pages": "^6.1.1"
+        "gh-pages": "^6.3.0"
     }
 }
