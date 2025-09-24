@@ -61,7 +61,7 @@ export const COL_NAME_INDICE = Object.freeze(
 // this is the old one:
 //const webAppKey = 'AKfycbxhSnJK69NycGVL5ktttLlkMwVcwZCk9sIwUcvsXDik_23k-ZWyL6-c2QlA43hn70AL';
 
-const webAppKey = 'AKfycbzTrbM51qVfKdkd0GVCYXlfBbvhWxS8gRnub9w8QUpcDUKXyoew8WmGeW12rRwBhjtoGA';
+const webAppKey = 'AKfycbzoZeOGDpFj63A5KJ034_U14O6laSg0U9ycIfCf23-arnECM4_GGywbkV3YDvqJzbuQLQ';
 
 export const GAS_URL = `https://script.google.com/macros/s/${webAppKey}/exec`;
 

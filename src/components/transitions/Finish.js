@@ -46,7 +46,7 @@ const Finish = ( {state} ) => {
 
         const csvContentArray = [
             csvMetaBufRef.current.join('\n'),
-            '---',
+            '$$$',
             Object.keys(CSV_HEADER).join(','), 
             csvGameBufRef.current.map(row => row.join(',')).join('\n')
         ];
@@ -93,7 +93,7 @@ const Finish = ( {state} ) => {
                     setStatus('error');
                     return;
                 }
-                if (data.tangramTC && data.fileExists) {
+                if (data.taskCompleted && data.fileExists) {
                     console.log('Task completed and file successfully uploaded!');
                     setStatus('success');
                     return;
