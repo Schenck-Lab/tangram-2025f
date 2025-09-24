@@ -32,8 +32,12 @@ export const EVENT_CTRL = Object.freeze({
 /** Experiment and Data Collection ::::::::::::::::::::::::::::::::::::::::: */
 export const TASK_LIST = PUZZLE_SETS.PILOT_STUDY_2025_SPRING;
 export const TIME_LIMIT = Object.freeze({
-    task:  (60 * 7),  // 7 mins
-    total: (60 * 32), // 32 mins
+    // task:  (60 * 7),  // 7 mins
+    // total: (60 * 32), // 32 mins
+
+    // New setting for study 2025F
+    task:  (60 * 6),  // 6 mins
+    total: (60 * 26), // 26 mins
 });
 //export const TASK_LIST = PUZZLE_SETS.TINY_TEST;
 
@@ -54,8 +58,13 @@ export const COL_NAME_INDICE = Object.freeze(
 );
 
 // Google App Script | Web app URL
-const webAppKey = 'AKfycbxhSnJK69NycGVL5ktttLlkMwVcwZCk9sIwUcvsXDik_23k-ZWyL6-c2QlA43hn70AL';
+// this is the old one:
+//const webAppKey = 'AKfycbxhSnJK69NycGVL5ktttLlkMwVcwZCk9sIwUcvsXDik_23k-ZWyL6-c2QlA43hn70AL';
+
+const webAppKey = 'AKfycbzTrbM51qVfKdkd0GVCYXlfBbvhWxS8gRnub9w8QUpcDUKXyoew8WmGeW12rRwBhjtoGA';
+
 export const GAS_URL = `https://script.google.com/macros/s/${webAppKey}/exec`;
+
 export const ACTION = {
     loginVerification: 'loginVerification',
     completionVerification: 'completionVerification',

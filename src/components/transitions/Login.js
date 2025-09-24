@@ -40,9 +40,12 @@ function Login({ onEnterGame }) {
                     lastName.current = data.lastName;
                     emailAddress.current = email;
                     
-                    setTaskCompleted(data.taskCompleted);
+                    setTaskCompleted(data.tangramTC);
                     setSuccessMessage(`Welcome, ${data.firstName} ${data.lastName}!`);
                     setValidated(true);
+
+                    console.log(`here`);
+                    console.log(data);
                 } else {
                     setError('Email not found. Please enter a valid registered email.');
                 }
@@ -83,6 +86,11 @@ function Login({ onEnterGame }) {
                     onChange={(e) => setEmail(e.target.value)}
                     disabled={loading || validated}
                     size='large'
+                    onKeyDown={(e) => {
+                        if (e.key === "Enter") {
+                            handleLogin();
+                        }
+                    }}
                 />
 
                 <Button 

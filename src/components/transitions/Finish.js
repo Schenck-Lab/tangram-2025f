@@ -28,7 +28,7 @@ const Finish = ( {state} ) => {
         const hour   = String(now.getHours()).padStart(2, '0');
         const minute = String(now.getMinutes()).padStart(2, '0');
         const suffix = isDownloaded ? '_DL.csv' : '.csv';
-        return `${pid.current}_${F}${L}_${month}${day}_${hour}${minute}${suffix}`;
+        return `${pid.current}_TAN_${F}${L}_${month}${day}_${hour}${minute}${suffix}`;
     }
 
     const generateCSVContent = () => {
@@ -93,7 +93,7 @@ const Finish = ( {state} ) => {
                     setStatus('error');
                     return;
                 }
-                if (data.taskCompleted && data.fileExists) {
+                if (data.tangramTC && data.fileExists) {
                     console.log('Task completed and file successfully uploaded!');
                     setStatus('success');
                     return;

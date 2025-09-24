@@ -201,15 +201,18 @@ export const PUZZLE_LIST = Object.freeze({
 export const PUZZLE_SETS = {
     TINY_TEST: ['Square', 'InclinedChair'],
     
-    //Final Order: rocket, fox, mountain, square, ninja star, heart, chair, abstract zero
+    // Final Order: rocket, fox, mountain, square, ninja star, heart, chair, abstract zero
+    // New Order (Sep 22 2025): 
+    //     Square, Fox, Rocket, Ninja Star, 
+    //     Heart, Chair, Mountain, and Abstract Zero
     PILOT_STUDY_2025_SPRING: [
-        'Rocket',          // object | symmetric |
-        'Fox',             // animal | assym.    | fixed rotation
-        'Mountain',        // object | symmetric |
         'Square',          // Gemo.  | symmetric | 
+        'Fox',             // animal | assym.    | fixed rotation
+        'Rocket',          // object | symmetric |
         'NinjaStar',       // object | symmetric | spining*
         'Heart',           // object | symmetric | fixed rotation
         'InclinedChair',   // object | symmetric | 
+        'Mountain',        // object | symmetric |
         'AbstractZero',    // symbol | symmetric | fixed rotation
     ],
 };
